@@ -1,0 +1,22 @@
+body {
+  font-family: system-ui, sans-serif;
+  max-width: 900px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+  color: #1f2933;
+}
+
+h1 { font-size: 1.5rem; }
+
+#compteur { color: #7b8794; font-size: 0.9rem; }
+
+.carte {
+  border: 1px solid #d8dde2;
+  border-left: 4px solid #2c6e9b;
+  border-radius: 4px;
+  padding: 0.75rem 1rem;
+  margin-bottom: 0.75rem;
+}
+
+.carte h2 { margin: 0 0 0.25rem; font-size: 1.05rem; }
+.carte p  { margin: 0; color: #5a6572; font-size: 0.9rem; }

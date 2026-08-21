@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Médiathèque collaborative</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <h1>Catalogue de la médiathèque</h1>
+  <p id="compteur"></p>
+  <div id="catalogue"></div>
+
+  <!-- ORDRE IMPORTANT : app.js declare RENDUS, les modules le remplissent ensuite. -->
+  <script src="data/catalogue.js"></script>
+  <script src="js/app.js"></script>
+
+  <!-- Un module par developpeur. Ces balises sont deja en place : n'y touchez pas. -->
+  <script src="js/livre.js"></script>
+  <script src="js/film.js"></script>
+  <script src="js/disque.js"></script>
+  <script src="js/magazine.js"></script>
+</body>
+</html>
